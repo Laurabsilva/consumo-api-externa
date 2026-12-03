@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Busca de Personagens - Dragon Ball</title>
+    <link rel="stylesheet" href="dragonball.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+    <main class="container">
+        <h1>Dragon Ball</h1>
+        <p>Pesquise seus personagens favoritos!</p>
+
+        <form id="form-busca">
+            <input
+                type="text"
+                id="nome-personagem"
+                placeholder="Digite o nome do personagem"
+                required
+            >
+            <button type="submit">Pesquisar</button>
+        </form>
+
+        <p id="mensagem"></p>
+        <section id="resultados" class="personagens"></section>
+    </main>
+
+    <script src="dragonball.js"></script>
+</body>
+</html>
